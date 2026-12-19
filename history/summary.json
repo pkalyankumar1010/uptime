@@ -10,14 +10,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 393,
-    "timeDay": 446,
-    "timeWeek": 387,
-    "timeMonth": 436,
-    "timeYear": 401,
-    "dailyMinutesDown": {
-      "2025-12-19": 21
-    }
+    "time": 392,
+    "timeDay": 238,
+    "timeWeek": 369,
+    "timeMonth": 432,
+    "timeYear": 400,
+    "dailyMinutesDown": {}
   },
   {
     "name": "SUMA Blog",
@@ -31,12 +29,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 676,
-    "timeDay": 806,
-    "timeWeek": 693,
-    "timeMonth": 718,
-    "timeYear": 634,
+    "timeDay": 459,
+    "timeWeek": 669,
+    "timeMonth": 715,
+    "timeYear": 632,
     "dailyMinutesDown": {
-      "2025-12-19": 21,
       "2026-02-24": 56
     }
   },
@@ -52,13 +49,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 238,
-    "timeDay": 427,
-    "timeWeek": 313,
-    "timeMonth": 316,
-    "timeYear": 245,
-    "dailyMinutesDown": {
-      "2025-12-19": 21
-    }
+    "timeDay": 125,
+    "timeWeek": 308,
+    "timeMonth": 310,
+    "timeYear": 246,
+    "dailyMinutesDown": {}
   },
   {
     "name": "BEIverilog",
@@ -72,10 +67,10 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.01%",
     "time": 128,
-    "timeDay": 78,
-    "timeWeek": 62,
-    "timeMonth": 60,
-    "timeYear": 97,
+    "timeDay": 34,
+    "timeWeek": 61,
+    "timeMonth": 59,
+    "timeYear": 96,
     "dailyMinutesDown": {
       "2026-01-20": 1395,
       "2026-01-19": 1440,
@@ -109,8 +104,8 @@
       "2025-12-22": 1440,
       "2025-12-21": 1440,
       "2025-12-20": 1440,
-      "2025-12-19": 1440,
-      "2026-12-18": 298,
+      "2026-12-19": 292,
+      "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -456,13 +451,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 229,
-    "timeDay": 370,
-    "timeWeek": 294,
-    "timeMonth": 269,
+    "timeDay": 88,
+    "timeWeek": 284,
+    "timeMonth": 261,
     "timeYear": 245,
-    "dailyMinutesDown": {
-      "2025-12-19": 21
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Electron",
@@ -476,12 +469,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 256,
-    "timeDay": 173,
-    "timeWeek": 275,
-    "timeMonth": 297,
-    "timeYear": 242,
+    "timeDay": 246,
+    "timeWeek": 266,
+    "timeMonth": 294,
+    "timeYear": 243,
     "dailyMinutesDown": {
-      "2025-12-19": 21,
       "2026-04-23": 104
     }
   },
@@ -497,9 +489,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 191,
-    "timeDay": 187,
-    "timeWeek": 169,
-    "timeMonth": 184,
+    "timeDay": 28,
+    "timeWeek": 166,
+    "timeMonth": 182,
     "timeYear": 187,
     "dailyMinutesDown": {}
   },
@@ -515,10 +507,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 287,
-    "timeDay": 63,
-    "timeWeek": 237,
-    "timeMonth": 247,
-    "timeYear": 280,
+    "timeDay": 404,
+    "timeWeek": 240,
+    "timeMonth": 251,
+    "timeYear": 281,
     "dailyMinutesDown": {
       "2026-05-05": 74
     }
